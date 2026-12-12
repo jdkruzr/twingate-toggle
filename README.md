@@ -23,6 +23,10 @@ Tested on GNOME Shell 50.1 (Ubuntu) only.
 
 ## Build and install
 
+A prebuilt `.deb` is attached to each
+[release](https://github.com/jdkruzr/twingate-toggle/releases). To build it
+yourself:
+
     ./build.sh
     sudo apt install ./dist/gnome-shell-extension-twingate-toggle_*_all.deb
     gnome-extensions enable twingate-toggle@local    # after next login
