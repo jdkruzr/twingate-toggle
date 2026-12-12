@@ -1,0 +1,5 @@
+gnome-shell-extension-twingate-toggle (1.0.0) unstable; urgency=low
+
+  * Initial release: Quick Settings tile, resource list, top-bar indicator.
+
+ -- jdkruzr <jarett@reticulum.us>  Sat, 12 Dec 2026 16:10:00 -0600

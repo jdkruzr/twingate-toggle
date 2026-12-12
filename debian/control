@@ -1,0 +1,19 @@
+Package: gnome-shell-extension-twingate-toggle
+Version: @VERSION@
+Section: gnome
+Priority: optional
+Architecture: all
+Maintainer: jdkruzr <jarett@reticulum.us>
+Depends: gnome-shell (>= 50~), gnome-shell (<< 51~)
+Recommends: twingate
+Suggests: polkitd
+Installed-Size: @SIZE@
+Description: Quick Settings toggle for the Twingate client
+ Adds a "Twingate" tile to GNOME Shell's Quick Settings dropdown. The tile
+ shows the client's connection state, lists the resources you can reach,
+ and starts or stops twingate.service when clicked. A VPN icon appears in
+ the top bar while connected.
+ .
+ Starting and stopping the service authenticates through polkit. An optional
+ rule that skips the password prompt is shipped as an example under
+ /usr/share/doc/gnome-shell-extension-twingate-toggle/examples/.

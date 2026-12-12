@@ -1,0 +1,7 @@
+{
+  "uuid": "twingate-toggle@local",
+  "name": "Twingate Toggle",
+  "description": "Quick Settings toggle for the Twingate client: shows connection state and resources, starts/stops twingate.service.",
+  "shell-version": ["50"],
+  "version": 1
+}
